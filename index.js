@@ -17,7 +17,7 @@ let employees = [
 ];
 let newCar = {
     brand: "Lexus",
-    year: "2020"
+    year: 2020
 };
 //Union
 let x = 22;

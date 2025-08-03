@@ -30,7 +30,7 @@ interface Car1 {
  
 let newCar: Car1 = {
     brand: "Lexus",
-    year: "2020"
+    year: 2020
 }
 
 //Union
@@ -68,7 +68,7 @@ enum Eyecolor {
 
 interface Student{
     name: string, 
-    age: number,
+    age?: number,
     eyeColor: Eyecolor
 } 
 
@@ -81,5 +81,4 @@ displayStudent({
     name: "Jack",
     age: 20,
     eyeColor: Eyecolor.blue
-
 })
